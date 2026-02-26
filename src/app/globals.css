@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-color: #E3E2DC;
+  --signature-color: #99d5cd;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background-color: var(--background-color);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Glassmorphism utilities */
+.glass-card {
+  @apply backdrop-blur-xl bg-white/80 border border-white/50 shadow-xl hover:shadow-2xl transition-all duration-500;
+}
+
+.glass-button-cta {
+  @apply backdrop-blur-xl border-white/50 hover:shadow-2xl active:scale-95 transition-all duration-300;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
